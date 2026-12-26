@@ -14,7 +14,7 @@ experiments. It is an evaluation, not a plan to replace Godot or the NVIDIA RTX 
   - `Ahwoo.Brutal.Glfw` 2026.10.4
   - `Ahwoo.Brutal.Vulkan` 2026.10.2, `Ahwoo.Brutal.Vulkan.Abstractions` 2026.10.2 and `Ahwoo.Brutal.ShaderC` 2026.10.2
     (M2 only)
-- **SDK:** .NET 10, through the repository's `global.json`. Run `dotnet` from inside the repository, because the
+- **SDK:** .NET 11, through the repository's `global.json`. Run `dotnet` from inside the repository, because the
   current directory decides which SDK runs.
 
 ## Licence obligations
@@ -840,8 +840,8 @@ Level 3 of the sanctuary needs about 34,000 boxes and is refused with too-many-b
 dotnet run -c Release --project Lego.Cli -- test
 dotnet run -c Release --project Lego.Cli -- blocks
 dotnet run -c Release --project Lego.Cli -- describe temple@1 --seed 7 --arg column=2
-HallSlice/bin/Release/net10.0/HallSlice.exe 8 --lego sanctuary --seed 7 [--arg level=2] [--hidden] [--capture FILE.png] [--cycles 100]
-HallSlice/bin/Release/net10.0/HallSlice.exe 180 --tour 6 --vsync --seed 7
+HallSlice/bin/Release/net11.0/HallSlice.exe 8 --lego sanctuary --seed 7 [--arg level=2] [--hidden] [--capture FILE.png] [--cycles 100]
+HallSlice/bin/Release/net11.0/HallSlice.exe 180 --tour 6 --vsync --seed 7
 ```
 
 `--tour SECONDS` shows the composition step by step, a step every SECONDS:

@@ -34,7 +34,7 @@
       "sha256": "6dc38cdd07858905acac8c3fb88860557b3b939e05e5723393b3a0c749fcc1cb",
       "bytes": 2571,
       "included": true,
-      "extracted_sha256": "e18ad6076a0475a36692d6fbf510a1ed2e0f6285c7ba5675eda3b1efca913aef",
+      "extracted_sha256": "838de3ecf365a571c95cbba7339a0e20545c57e9aa8f09fa67d41c8b47cca1b3",
       "modified_for_extraction": true
     },
     {
@@ -167,8 +167,8 @@
       "sha256": "24e90ca40840a6da9e66a7a07bc18e5e2f111de75b69bd580820701a9bb09dce",
       "bytes": 17422,
       "included": true,
-      "extracted_sha256": "24e90ca40840a6da9e66a7a07bc18e5e2f111de75b69bd580820701a9bb09dce",
-      "modified_for_extraction": false
+      "extracted_sha256": "6d9fd1b65624370745e217de0e499915ba28fe4a686be18d1d4e6f2a18ae55cb",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/Colossus/textures/bake_blender.py",
@@ -409,8 +409,8 @@
       "sha256": "fbb229836c448ce21bf6985890101e2c06de7a69f62b09b345268bff69d0c3fc",
       "bytes": 1222,
       "included": true,
-      "extracted_sha256": "fbb229836c448ce21bf6985890101e2c06de7a69f62b09b345268bff69d0c3fc",
-      "modified_for_extraction": false
+      "extracted_sha256": "1c20576abffd62b31c9890e0079b0823141d74816c7c4592986a518a1f0624cd",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/HallSlice/LegoAdapter.cs",
@@ -445,8 +445,8 @@
       "sha256": "d2bd433dc7004a18f26b26ff198aa70f27d5dd5d1fde67deefd7d1321d41fb86",
       "bytes": 11110,
       "included": true,
-      "extracted_sha256": "d2bd433dc7004a18f26b26ff198aa70f27d5dd5d1fde67deefd7d1321d41fb86",
-      "modified_for_extraction": false
+      "extracted_sha256": "995b49b0c5b51f3966ba51cd2d519e3ed2eac2409ff5a122adc573ee92c6a59c",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/HelloBrutal/HelloBrutal.csproj",
@@ -454,8 +454,8 @@
       "sha256": "635f1ceb1421a73b61a3f96169020a9e39fb07622e9b8f54cd04e96a5f015f11",
       "bytes": 697,
       "included": true,
-      "extracted_sha256": "635f1ceb1421a73b61a3f96169020a9e39fb07622e9b8f54cd04e96a5f015f11",
-      "modified_for_extraction": false
+      "extracted_sha256": "29d71b88d247f0e31563ffa0f526a375108481f628fac09211c02270b9df82de",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/HelloBrutal/Program.cs",
@@ -472,8 +472,8 @@
       "sha256": "332c82871333a35e9c7fb5926345ee8823df017a8347673b1c9fa1e85dffc56d",
       "bytes": 8917,
       "included": true,
-      "extracted_sha256": "332c82871333a35e9c7fb5926345ee8823df017a8347673b1c9fa1e85dffc56d",
-      "modified_for_extraction": false
+      "extracted_sha256": "a2462ed925167c9a62d5a37f121fcdbad348ef0244015772f139aa53f172facf",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/Lego.Cli/Lego.Cli.fsproj",
@@ -481,8 +481,8 @@
       "sha256": "f7ab2b9cc132eeca84151adbda1584375c753654aad6dc460593f0c6dc3bbd60",
       "bytes": 700,
       "included": true,
-      "extracted_sha256": "f7ab2b9cc132eeca84151adbda1584375c753654aad6dc460593f0c6dc3bbd60",
-      "modified_for_extraction": false
+      "extracted_sha256": "865a75548355d3940d7676d61050d3e8d0406099cc56354fd525dbf535307703",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/Lego.Cli/Program.fs",
@@ -508,8 +508,8 @@
       "sha256": "43906190c1ff1055deee4b8d5e81898a1e3d2cd1f7082dec70c406ea93bc8f73",
       "bytes": 434,
       "included": true,
-      "extracted_sha256": "43906190c1ff1055deee4b8d5e81898a1e3d2cd1f7082dec70c406ea93bc8f73",
-      "modified_for_extraction": false
+      "extracted_sha256": "a35f8b38cc1d22840741e04b80cc33e994a45fb3ffdd3b3f80794ac63c0775ab",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/Lego/Api.fs",
@@ -562,8 +562,8 @@
       "sha256": "e46037255b42f4d162d64f4699d0667c4a31f2e9e4e9e34ce5556112d7f93dd3",
       "bytes": 979,
       "included": true,
-      "extracted_sha256": "e46037255b42f4d162d64f4699d0667c4a31f2e9e4e9e34ce5556112d7f93dd3",
-      "modified_for_extraction": false
+      "extracted_sha256": "2b9f887ddfa329624585605191041fd1da8c67a6b1028d879cf13efbe2fa2591",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/Lego/Model.fs",
@@ -616,8 +616,8 @@
       "sha256": "ec99fbed7bed8cc0aed93cb1e9d0dc9a20acbda3e332ad6a7e3fe59fa28042d1",
       "bytes": 306,
       "included": true,
-      "extracted_sha256": "ec99fbed7bed8cc0aed93cb1e9d0dc9a20acbda3e332ad6a7e3fe59fa28042d1",
-      "modified_for_extraction": false
+      "extracted_sha256": "bfd2891099cec7e6f43ca1c1dad305f7e7bdf4871a8692cfd8e13b269a448ade",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/README.md",
@@ -625,7 +625,7 @@
       "sha256": "c7c0b7f8bdce05e92e23ab6a3bdac76716437b3215c7d8bd4184e4d616dbbb43",
       "bytes": 92963,
       "included": true,
-      "extracted_sha256": "90bad8416e30305e35353cadf25751b7c2ad413b5c6baa452b6bfc27fb833e2e",
+      "extracted_sha256": "5335f542baa8865af65f65686291c8230de44f2c81f6ee8b58cabcf926a6657e",
       "modified_for_extraction": true
     },
     {
@@ -643,8 +643,8 @@
       "sha256": "8bf5bd4032b0f4b46431723ba860111c007c84eeb0f36caeea4b6627da00d4c9",
       "bytes": 4523,
       "included": true,
-      "extracted_sha256": "8bf5bd4032b0f4b46431723ba860111c007c84eeb0f36caeea4b6627da00d4c9",
-      "modified_for_extraction": false
+      "extracted_sha256": "eecc377c0c06e069fd8832c589aefcd130bf89071dd1ca5375fa5125639c6eac",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/Tour/packages.lock.json",
@@ -652,8 +652,8 @@
       "sha256": "996c22c7be8952af9f3c3fbcace6f9d0a99756d5c4ad14f8b2207e8b0e7b1a2e",
       "bytes": 27493,
       "included": true,
-      "extracted_sha256": "996c22c7be8952af9f3c3fbcace6f9d0a99756d5c4ad14f8b2207e8b0e7b1a2e",
-      "modified_for_extraction": false
+      "extracted_sha256": "44db1a76581963ce4648c95bd3cece7209c1aec7ff17f85b1c05efabea218627",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/evidence/colossus-20261020.png",
@@ -842,8 +842,8 @@
       "sha256": "975374171316780e2f3938042104262e601fbeff5cf18f6b5803d621e0ece788",
       "bytes": 7502,
       "included": true,
-      "extracted_sha256": "975374171316780e2f3938042104262e601fbeff5cf18f6b5803d621e0ece788",
-      "modified_for_extraction": false
+      "extracted_sha256": "7091c854dc4e07f19ea0bfa736dd50423cd7d083eca5c28c9885668dfcfbb1db",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/run-m2.ps1",
@@ -851,8 +851,8 @@
       "sha256": "d443214bc4d20b3841bbd5d8f8276474cc9bcbe4c74b494a03c6e3c943c7329c",
       "bytes": 12509,
       "included": true,
-      "extracted_sha256": "d443214bc4d20b3841bbd5d8f8276474cc9bcbe4c74b494a03c6e3c943c7329c",
-      "modified_for_extraction": false
+      "extracted_sha256": "e90d1fed08e0b37ce76ca8f869c9ea0d3a57b8d5b07cb6e05b93dbd499bdcac5",
+      "modified_for_extraction": true
     },
     {
       "path": "Experiments/Brutal/run-m3.ps1",
@@ -860,8 +860,8 @@
       "sha256": "d3def2897f60632a054dd6263483dda3266594a5369d740b6c87075f17b06b5b",
       "bytes": 8762,
       "included": true,
-      "extracted_sha256": "d3def2897f60632a054dd6263483dda3266594a5369d740b6c87075f17b06b5b",
-      "modified_for_extraction": false
+      "extracted_sha256": "137596f997720c5083dd15f8ff80f5f244c7b112e2cee822f76d8e5a75faf6cb",
+      "modified_for_extraction": true
     }
   ],
   "licence_texts": [
@@ -919,7 +919,8 @@
     "Colossus/Program.cs: voice-state mirror opt-in via --voice-mirror.",
     "Colossus/Colossus.csproj: optional baked assets copied only when present; procedural runtime fallbacks retained.",
     "Colossus/Program.cs, Streamline.cs and Brutal/README.md: Streamline's folder only from an explicit --sl-path; no source-machine default.",
-    "Reserve city traffic instances before clamping the Colossus swarm; preserve this PR #2 correction as an exact-match extraction edit."
+    "Reserve city traffic instances before clamping the Colossus swarm; preserve this PR #2 correction as an exact-match extraction edit.",
+    ".NET 11: the six projects, their run scripts and Brutal/README.md name net11.0, and the six packages.lock.json are restored for it; GA #840 stays on net10.0."
   ],
   "source_pull_request_base": "https://github.com/GuitarAlchemist/ga/pull/839",
   "previous_source_commit": "9b0aac40549a5cebb155b64c2cc2d900f4345ea9"

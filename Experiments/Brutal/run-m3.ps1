@@ -70,7 +70,7 @@ if ($code -ne 0) {
 }
 Note '- Build: PASS'
 
-$exe = Join-Path $proj 'bin\Release\net10.0\HallSlice.exe'
+$exe = Join-Path $proj 'bin\Release\net11.0\HallSlice.exe'
 $shell = New-Object -ComObject WScript.Shell
 $rows = [System.Collections.Generic.List[string]]::new()
 $logs = [System.Collections.Generic.List[string]]::new()

@@ -44,6 +44,18 @@ No GPU/window/audio/streaming test was run. No new renderer or stream process wa
 Existing screenshots/reports are historical upstream evidence, not new validation results.
 Local build/restore logs and generated bin/obj are ignored; VALIDATION.json retains each log's SHA-256.
 No binary release, official logo startup or complete native-distribution compliance is claimed.
+## .NET 11
+
+The six projects target net11.0 and `global.json` pins SDK 11.0.101. The sections above and below describe the runs
+made with .NET 10; CI now repeats them with exactly SDK 11.0.101.
+
+- On Linux with SDK 11.0.101, the six locked restores pass from nuget.org alone, the six projects build, and the Go
+  tests, `verify` and the four city traffic cases pass.
+- The Lego tests give the same results as on .NET 10 on the same Linux host: 20 pass, and `sanctuary` fails its recorded hash on both.
+- The locks lose the `Microsoft.Extensions` abstractions that .NET 11 ships in its shared framework. FSharp.Core goes
+  from 10.0.113 to 11.0.102, the version SDK 11.0.101 brings. No direct pin changes.
+- No Windows, GPU, window or audio run was made for this change.
+
 ## PR #2 review corrections
 
 - Snapshot sync first reads and validates every Git blob and extraction edit and

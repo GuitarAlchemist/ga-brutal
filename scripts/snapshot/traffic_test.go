@@ -45,7 +45,7 @@ foreach (var c in new[] { (0,0,40000), (1024,0,40000), (2000,281,38743), (40743,
 Console.WriteLine("Traffic capacity: four boundary cases pass");
 `
 	root := t.TempDir()
-	project := `<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net10.0</TargetFramework></PropertyGroup></Project>`
+	project := `<Project Sdk="Microsoft.NET.Sdk"><PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net11.0</TargetFramework></PropertyGroup></Project>`
 	if err := os.WriteFile(filepath.Join(root, "Test.csproj"), []byte(project), 0644); err != nil {
 		t.Fatal(err)
 	}
