@@ -42,8 +42,26 @@ type edit struct {
 	new     string
 }
 
+// net11 moves a project to .NET 11: GA #840 stays on net10.0.
+var net11 = edit{old: "<TargetFramework>net10.0</TargetFramework>", new: "<TargetFramework>net11.0</TargetFramework>"}
+
 var edits = map[string][]edit{
+	"Experiments/Brutal/HallSlice/HallSlice.csproj":     {net11},
+	"Experiments/Brutal/HelloBrutal/HelloBrutal.csproj": {net11},
+	"Experiments/Brutal/Lego.Cli/Lego.Cli.fsproj":       {net11},
+	"Experiments/Brutal/Lego/Lego.fsproj":               {net11},
+	"Experiments/Brutal/Tour/Tour.csproj":               {net11},
+	"Experiments/Brutal/run-m1.ps1": {
+		{old: `bin\Release\net10.0\HelloBrutal.exe`, new: `bin\Release\net11.0\HelloBrutal.exe`},
+	},
+	"Experiments/Brutal/run-m2.ps1": {
+		{old: `bin\Release\net10.0\HallSlice.exe`, new: `bin\Release\net11.0\HallSlice.exe`},
+	},
+	"Experiments/Brutal/run-m3.ps1": {
+		{old: `bin\Release\net10.0\HallSlice.exe`, new: `bin\Release\net11.0\HallSlice.exe`},
+	},
 	"Experiments/Brutal/Colossus/Colossus.csproj": {
+		net11,
 		{old: `<None Include="head\head_points.bin" CopyToOutputDirectory="PreserveNewest" />`,
 			new: `<None Include="head\head_points.bin" Condition="Exists('head\head_points.bin')" CopyToOutputDirectory="PreserveNewest" />`},
 		{old: `<None Include="city\towers.glb" CopyToOutputDirectory="PreserveNewest" />`,
@@ -73,13 +91,25 @@ var edits = map[string][]edit{
 			new: "(--sl-path, which this extraction\n// requires; Streamline 2.14.1's bin from NVIDIA's own release)"},
 	},
 	"Experiments/Brutal/README.md": {
+		{old: "- **SDK:** .NET 10, through", new: "- **SDK:** .NET 11, through"},
+		{old: "HallSlice/bin/Release/net10.0/HallSlice.exe 8 --lego", new: "HallSlice/bin/Release/net11.0/HallSlice.exe 8 --lego"},
+		{old: "HallSlice/bin/Release/net10.0/HallSlice.exe 180 --tour", new: "HallSlice/bin/Release/net11.0/HallSlice.exe 180 --tour"},
 		{pattern: regexp.MustCompile("`--sl-path`, by default\n  `[^`\n]*`, Streamline 2\\.14\\.1's `bin` that the Observatory's RTX build fetched\\."),
 			new: "`--sl-path DIR`, which\n  this extraction requires, Streamline 2.14.1's `bin` from NVIDIA's own release."},
 	},
 }
 
-// kept files are unchanged upstream since the first extraction: their edited copy stays as it is.
-var kept = map[string]bool{"Experiments/Brutal/Colossus/Speech.cs": true}
+// kept files are unchanged upstream since their edit here: their edited copy stays as it is. The locks are restored for
+// .NET 11, so an upstream change of one asks for a new restore here.
+var kept = map[string]bool{
+	"Experiments/Brutal/Colossus/Speech.cs":             true,
+	"Experiments/Brutal/Colossus/packages.lock.json":    true,
+	"Experiments/Brutal/HallSlice/packages.lock.json":   true,
+	"Experiments/Brutal/HelloBrutal/packages.lock.json": true,
+	"Experiments/Brutal/Lego.Cli/packages.lock.json":    true,
+	"Experiments/Brutal/Lego/packages.lock.json":        true,
+	"Experiments/Brutal/Tour/packages.lock.json":        true,
+}
 
 // editedPaths lists every file the extraction changes, sorted.
 func editedPaths() []string {
@@ -184,7 +214,7 @@ func syncSnapshot(ga, commit, root string) (string, error) {
 		switch {
 		case kept[path]:
 			if oldRows[path].GitBlob != blob {
-				return "", fmt.Errorf("%s changed upstream since the first extraction: redo its edit", path)
+				return "", fmt.Errorf("%s changed upstream since its edit here: redo the edit", path)
 			}
 			if out, err = os.ReadFile(target); err != nil {
 				return "", err

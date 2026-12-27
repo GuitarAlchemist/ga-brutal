@@ -11,9 +11,10 @@ No merge, deployment, stream restart or owner acknowledgement is claimed. Observ
 
 ## Contents
 
-Six .NET 10 projects are under `Experiments/Brutal/`: `HelloBrutal`, `HallSlice`, `Colossus` and `Tour` in C#, and
+Six .NET 11 projects are under `Experiments/Brutal/`: `HelloBrutal`, `HallSlice`, `Colossus` and `Tour` in C#, and
 the F# `Lego` library with its `Lego.Cli`. `HallSlice` and `Colossus` reference `Lego`; no project references GA.
-They keep their original lock files, C#/F#/Python/PowerShell sources and historical reports.
+GA #840 stays on .NET 10: the move to .NET 11 is an extraction edit, and the lock files are restored for it.
+The C#/F#/Python/PowerShell sources and historical reports are otherwise kept.
 The twelve documented Colossus texture PNGs are included unchanged. `PROVENANCE.json` records every source
 blob and SHA-256, including excluded assets; `SOURCE_HISTORY.md` links the source commits.
 
@@ -24,14 +25,14 @@ for this extraction; their source hashes are retained rather than redistributing
 
 ## Build and use
 
-SDK: `global.json` pins 10.0.104 with `latestFeature` roll-forward (validation host has 10.0.113).
+SDK: `global.json` pins 11.0.101 with `latestFeature` roll-forward.
 Each project has exact direct package pins and a NuGet lock. No project references GA. The new root build
 files intentionally exclude GA's warning/advisory suppressions, version overrides and blue/green slots.
 The locks retain `Microsoft.Extensions.ObjectPool` 11.0.0-preview.5.26302.115 where selected upstream;
-this is not represented as a stable .NET 10-only dependency graph.
-The F# locks pin the FSharp.Core that the SDK brings: 10.0.113, with SDK 10.0.113. Run `dotnet` from the repository
+this is not represented as a stable-only dependency graph.
+The F# locks pin the FSharp.Core that the SDK brings: 11.0.102, with SDK 11.0.101. Run `dotnet` from the repository
 root, so that `global.json` chooses the SDK. Run from elsewhere, a newer SDK brings its own FSharp.Core, and restore rewrites
-the Lego locks. CI (`.github/workflows/ci.yml`) installs exactly 10.0.113 and runs the checks below on each pull request.
+the Lego locks. CI (`.github/workflows/ci.yml`) installs exactly 11.0.101 and runs the checks below on each pull request.
 
 ```powershell
 dotnet restore Experiments/Brutal/Colossus/Colossus.csproj --locked-mode --disable-parallel

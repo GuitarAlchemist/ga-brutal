@@ -49,14 +49,14 @@ jobs:
         env:
           DOTNET_INSTALL_DIR: ${{ runner.temp }}\dotnet
         with:
-          dotnet-version: 10.0.113
+          dotnet-version: 11.0.101
           cache: true
           cache-dependency-path: Experiments/Brutal/*/packages.lock.json
 
-      - name: Only SDK 10.0.113
+      - name: Only SDK 11.0.101
         run: |
           dotnet --list-sdks
-          if ((dotnet --version) -ne '10.0.113') { throw "SDK $(dotnet --version), expected 10.0.113" }
+          if ((dotnet --version) -ne '11.0.101') { throw "SDK $(dotnet --version), expected 11.0.101" }
 
       - name: City traffic instance capacity (no engine)
         env:

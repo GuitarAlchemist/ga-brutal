@@ -115,7 +115,7 @@ public struct RECT { public int L, T, R, B; }
 '@
 [void][M2.Win]::SetProcessDPIAware()
 $gpuIdle = Gpu
-$exe = Join-Path $proj 'bin\Release\net10.0\HallSlice.exe'
+$exe = Join-Path $proj 'bin\Release\net11.0\HallSlice.exe'
 $log = Join-Path $out "m2-$stamp.log.md"
 $start = Get-Date
 $t = [Diagnostics.Stopwatch]::StartNew()

@@ -87,7 +87,7 @@ Get-ChildItem $pkgs -Directory -Filter 'ahwoo.brutal.*' | ForEach-Object {
 }
 
 # One run: wait for the window, send one key, take a screenshot, send Esc.
-$exe = Join-Path $proj 'bin\Release\net10.0\HelloBrutal.exe'
+$exe = Join-Path $proj 'bin\Release\net11.0\HelloBrutal.exe'
 $log = Join-Path $out "m1-$stamp.log.md"
 $t = [Diagnostics.Stopwatch]::StartNew()
 $p = Start-Process $exe -ArgumentList '10' -RedirectStandardOutput $log -PassThru -WindowStyle Normal
